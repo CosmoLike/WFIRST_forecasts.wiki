@@ -1,1 +1,4 @@
-# WFIRST forecast project details
+# Analysis choices
+
+## Survey numbers
+
