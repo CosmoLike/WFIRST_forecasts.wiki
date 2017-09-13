@@ -6,11 +6,11 @@ Goal of this project is to showcase the cosmological constraining power of WFIRS
 
 2. Metrics: We plan to use a std wp-wa metric and a metric reflecting constraining power wrt to modified gravity ideas, most likely mu-Sigma (not for all probe combinations)
 
-3. Trade studies (survey area and number density of galaxies)
+3. Galaxy samples: using lens sample vs redmagic sample for clustering component in 3x2pt)
 
 4. Small scales (information content when pushing clustering to 10,5,2 MPC or when using an HOD)
 
-5. Galaxy samples (different choices for the clustering sample in 3x2pt)
+5. Trade studies (survey area and number density of galaxies)
 
 6. WFIRST in Euclid mode -> using LSST overlap+synergies
 
