@@ -8,11 +8,11 @@ Goal of this project is to showcase the cosmological constraining power of WFIRS
 
 3. Galaxy samples: using lens sample vs redmagic sample for clustering component in 3x2pt)
 
-4. Small scales (information content when pushing clustering to 10,5,2 MPC or when using an HOD)
+4. Small scales: Information content when pushing clustering to 10,5,2 MPC or when using an HOD
 
-5. Trade studies (survey area and number density of galaxies)
+5. Trade studies: Survey area and number density of galaxies variations
 
-6. WFIRST in Euclid mode -> using LSST overlap+synergies
+6. WFIRST in Euclid mode -> using LSST overlap+synergies for photo-z
 
 
 
