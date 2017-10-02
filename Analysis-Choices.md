@@ -7,7 +7,7 @@
 
 ## Cosmology
 
-# Fiducial cosmology (following Planck_15_TT_TE_EE_lowP)
+### Fiducial cosmology (following Planck_15_TT_TE_EE_lowP)
 * cosmology.Omega_m   = 0.3156;
 * cosmology.Omega_v   = 0.6844;
 * cosmology.sigma_8   = 0.831;
