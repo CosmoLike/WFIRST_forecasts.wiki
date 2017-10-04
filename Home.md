@@ -13,3 +13,4 @@ Goal of this project is to showcase the cosmological constraining power of WFIRS
 5. Trade studies: Survey area and number density of galaxies variations
 
 6. WFIRST in Euclid mode -> using LSST overlap+synergies for photo-z
+![Systematics priors](www.slac.stanford.edu/~lise/WFIRST_sys.png)
