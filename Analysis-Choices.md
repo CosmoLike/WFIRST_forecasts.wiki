@@ -20,4 +20,4 @@
 * cosmology.f_NL = 0.0;
 
 ## Priors
-![systematics priors](http://slac.stanford.edu/~lise/WFIRST_sys.png)
+![systematics priors] http://slac.stanford.edu/~lise/WFIRST_sys.png
