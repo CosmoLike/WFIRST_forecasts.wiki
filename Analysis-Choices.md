@@ -16,10 +16,8 @@
 * cosmology.wa=0.;
 * cosmology.omb=0.0491685;
 * cosmology.h0=0.6727;
-* cosmology.coverH0= 2997.92458; 
 
-* cosmology.rho_crit = 7.4775e+21;
 * cosmology.f_NL = 0.0;
 
 ## Priors
-
+![systematics priors](http://slac.stanford.edu/~lise/WFIRST_sys.png)
