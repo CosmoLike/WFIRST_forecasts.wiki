@@ -7,7 +7,7 @@
 
 ### Short-term updates (by early 2018)
 * Implement the mass-dependent mass-observable scatter, e.g., [Murata et al. (2017)](http://adsabs.harvard.edu/cgi-bin/bib_query?arXiv:1707.01907).
-* Off-centering effect on lensing signal. It might be incorporated in the scatter, though.
+* Off-centering effect on lensing signal. It might be already accounted for in the scatter, though.
 
 ### Long-term updates
 * Add projection effect P(lambda_proj|lambda_true): Eduardo Rozo is writing a paper about modeling the projection effect.
