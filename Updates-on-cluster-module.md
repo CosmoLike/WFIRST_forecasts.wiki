@@ -10,5 +10,5 @@
 * Off-centering effect on lensing signal. It might be already accounted for in the scatter, though.
 
 ### Long-term updates
-* Add projection effect P(lambda_proj|lambda_true): Eduardo Rozo is writing a paper about modeling the projection effect.
-* Add incompleteness P(lambda_obs|lambda_proj).
+* Add richness- and redshift-dependent projection effect P(lambda_proj|lambda_true): Eduardo Rozo is writing a paper about modeling the projection effect.
+* Add richness- and redshift-dependent incompleteness P(lambda_obs|lambda_proj).
