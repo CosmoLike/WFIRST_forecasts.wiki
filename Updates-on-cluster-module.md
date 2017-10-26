@@ -12,3 +12,4 @@
 ### Long-term updates
 * Add richness- and redshift-dependent projection effect P(lambda_proj|lambda_true): Eduardo Rozo is writing a paper about modeling the projection effect.
 * Add richness- and redshift-dependent incompleteness P(lambda_obs|lambda_proj).
+* Add 2-halo term, but we should take care of systematics from a bias model and assembly bias.
