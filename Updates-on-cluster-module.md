@@ -30,10 +30,10 @@
       * prior: flat signm_0=[0.0, 1.5], q=[-1.5, 1.5]
       * These are from Murata et al. (2017).
 * Include off-centering in lensing signal assuming Gaussian as in Murata et al. (2017).
-   * The fraction of off-centered clusters for each redshift bin (f_cen, i) and Off-centering scale relative to aperture radius which is defined as R=1.0*(lamnda/100)**).2 [Mpc/h] (alpha_off)
+   * The fraction of off-centered clusters for each redshift bin (f_cen, i) and Off-centering scale relative to aperture radius which is defined as R=1.0*(lamnda/100)**).2 [Mpc/h] (alpha_off).
       * fiducial values: f_cen=0.5, alpha=0.08
       * prior: flat f_cen=[0., 1.0], alpha=[10^-4, 1.0]
       * These are from Murata et al. (2017).
 * Incompleteness for each redshift bin: c_i. Should we use the one as a function of redshift and richness?
-      * fiducial values: c_i=0.9
-      * prior: Gauss with sigma=0.05 and with a flat prior c_i<1
+   * fiducial values: c_i=0.9
+   * prior: Gauss with sigma=0.05 and with a flat prior c_i<1
