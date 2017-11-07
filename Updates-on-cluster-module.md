@@ -13,3 +13,24 @@
 * Add richness- and redshift-dependent projection effect P(lambda_proj|lambda_true): Eduardo Rozo is writing a paper about modeling the projection effect.
 * Add richness- and redshift-dependent incompleteness P(lambda_obs|lambda_proj).
 * Add 2-halo term, but we should take care of systematics from a bias model and assembly bias.
+
+### Parameterization for the WFIRST forecast paper (planned early 2018)
+* Cluster sample
+   * mass function coevolved with the scaling relation
+   * Richness bin: [20, 30], [30, 40], [40, 55], [55, 100]
+   * Redshift bin: [0.1, 0.4], [0.4, 0.7], [0.7, 1.0], [1.0, 1.5], [1.5, 2.0]
+       * See if cosmological constraints are improved when we include the highest redshift bin.
+* Forward model scaling relations with the mass-dependent scatter in [Murata et al. (2017)](http://adsabs.harvard.edu/cgi-bin/bib_query?arXiv:1707.01907). We add the redshift dependence to the mean relation. M_pivot is 3x10^14 M_sun/h.
+   * <ln lambda>(M) = A + B ln(M/M_pivot)  + C ln(1+z)
+      * fiducial values: A=3.2, B=1.0, C=0.0
+      * prior: flat A=[0.5, 5.0], B=[0.0, 2.0], C=[-0.5, 0.5]
+      * A and B are from Murata et al. (2017). C is from Krause & Eifler (2017).
+   * sigma_ln lambda|M = sigma_0 + q ln(M/M_pivot)
+      * fiducial values: sigma_0=0.45, q=-0.15
+      * prior: flat signm_0=[0.0, 1.5], q=[-1.5, 1.5]
+      * These are from Murata et al. (2017).
+* Include off-centering in lensing signal assuming Gaussian as in Murata et al. (2017).
+   * The fraction of off-centered clusters for each redshift bin (f_cen, i) and Off-centering scale relative to aperture radius which is defined as R=1.0*(lamnda/100)**).2 [Mpc/h] (alpha_off)
+      * fiducial values: f_cen=0.5, alpha=0.08
+      * prior: flag f_cen=[0., 1.0], alpha=[10^-4, 1.0]
+* Incompleteness for each redshift bin: N_i 
