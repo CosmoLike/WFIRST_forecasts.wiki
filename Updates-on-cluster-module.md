@@ -37,3 +37,4 @@
 * Incompleteness for each redshift bin: c_i. Should we use the one as a function of redshift and richness?
    * fiducial values: c_i=0.9
    * prior: Gaussian with sigma=0.05 and with a flat prior c_i<1
+* HSC clusters 0.1 < z < 1.1 [Oguri et al. (2017)](http://adsabs.harvard.edu/cgi-bin/bib_query?arXiv:1701.00818).
