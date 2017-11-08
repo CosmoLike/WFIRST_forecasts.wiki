@@ -16,7 +16,7 @@
 
 ### Parameterization for the WFIRST forecast paper (planned early 2018)
 * Cluster sample
-   * mass function coevolved with the scaling relation
+   * mass function convolved with the scaling relation
    * Richness bin: [20, 30], [30, 40], [40, 55], [55, 100]
    * Redshift bin: [0.1, 0.4], [0.4, 0.7], [0.7, 1.0], [1.0, 1.5], [1.5, 2.0]
        * See if cosmological constraints are improved when we include the highest redshift bin.
@@ -24,7 +24,7 @@
    * <ln lambda>(M) = A + B ln(M/M_pivot)  + C ln(1+z)
       * fiducial values: A=3.2, B=1.0, C=0.0
       * prior: flat A=[0.5, 5.0], B=[0.0, 2.0], C=[-0.5, 0.5]
-      * A and B are from [Murata et al. (2017)](http://adsabs.harvard.edu/cgi-bin/bib_query?arXiv:1707.01907). C is from Krause & Eifler (2017).
+      * A and B are from [Murata et al. (2017)](http://adsabs.harvard.edu/cgi-bin/bib_query?arXiv:1707.01907). C is from [Krause & Eifler (2017)](http://adsabs.harvard.edu/abs/2017MNRAS.470.2100K).
    * sigma_ln lambda|M = sigma_0 + q ln(M/M_pivot)
       * fiducial values: sigma_0=0.45, q=-0.15
       * prior: flat signm_0=[0.0, 1.5], q=[-1.5, 1.5]
@@ -37,4 +37,5 @@
 * Incompleteness for each redshift bin: c_i. Should we use the one as a function of redshift and richness?
    * fiducial values: c_i=0.9
    * prior: Gaussian with sigma=0.05 and with a flat prior c_i<1
+   * These are from [Krause & Eifler (2017)](http://adsabs.harvard.edu/abs/2017MNRAS.470.2100K).
 * HSC cluster catalog paper [Oguri et al. (2017)](http://adsabs.harvard.edu/cgi-bin/bib_query?arXiv:1701.00818) derived an N->M scaling relation (not M->N) with the 0.1 < z < 1.1 cluster sample, although the scaling relation was not derived as a function of redshift. We could use just the mean relation, but not scatter.
