@@ -37,4 +37,4 @@
 * Incompleteness for each redshift bin: c_i. Should we use the one as a function of redshift and richness?
    * fiducial values: c_i=0.9
    * prior: Gaussian with sigma=0.05 and with a flat prior c_i<1
-* HSC cluster catalog paper [Oguri et al. (2017)](http://adsabs.harvard.edu/cgi-bin/bib_query?arXiv:1701.00818) derived a scaling relation (N->M, not M->N) with the 0.1 < z < 1.1 cluster sample, although the scaling relation was not derived as a function of redshift.
+* HSC cluster catalog paper [Oguri et al. (2017)](http://adsabs.harvard.edu/cgi-bin/bib_query?arXiv:1701.00818) derived an N->M scaling relation (not M->N) with the 0.1 < z < 1.1 cluster sample, although the scaling relation was not derived as a function of redshift. We could use just the mean relation, but not scatter.
