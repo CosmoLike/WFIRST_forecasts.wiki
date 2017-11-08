@@ -24,16 +24,16 @@
    * <ln lambda>(M) = A + B ln(M/M_pivot)  + C ln(1+z)
       * fiducial values: A=3.2, B=1.0, C=0.0
       * prior: flat A=[0.5, 5.0], B=[0.0, 2.0], C=[-0.5, 0.5]
-      * A and B are from Murata et al. (2017). C is from Krause & Eifler (2017).
+      * A and B are from [Murata et al. (2017)](http://adsabs.harvard.edu/cgi-bin/bib_query?arXiv:1707.01907). C is from Krause & Eifler (2017).
    * sigma_ln lambda|M = sigma_0 + q ln(M/M_pivot)
       * fiducial values: sigma_0=0.45, q=-0.15
       * prior: flat signm_0=[0.0, 1.5], q=[-1.5, 1.5]
-      * These are from Murata et al. (2017).
-* Include off-centering in lensing signal assuming Gaussian as in Murata et al. (2017).
+      * These are from [Murata et al. (2017)](http://adsabs.harvard.edu/cgi-bin/bib_query?arXiv:1707.01907).
+* Include off-centering in lensing signal assuming Gaussian as in [Murata et al. (2017)](http://adsabs.harvard.edu/cgi-bin/bib_query?arXiv:1707.01907).
    * The fraction of off-centered clusters for each redshift bin (f_cen, i) and Off-centering scale relative to aperture radius which is defined as R=1.0*(lamnda/100)**).2 [Mpc/h] (alpha_off).
       * fiducial values: f_cen=0.5, alpha=0.08
       * prior: flat f_cen=[0., 1.0], alpha=[10^-4, 1.0]
-      * These are from Murata et al. (2017).
+      * These are from [Murata et al. (2017)](http://adsabs.harvard.edu/cgi-bin/bib_query?arXiv:1707.01907).
 * Incompleteness for each redshift bin: c_i. Should we use the one as a function of redshift and richness?
    * fiducial values: c_i=0.9
    * prior: Gaussian with sigma=0.05 and with a flat prior c_i<1
