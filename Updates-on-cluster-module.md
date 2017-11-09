@@ -21,7 +21,7 @@
    * Redshift bin: [0.1, 0.4], [0.4, 0.7], [0.7, 1.0], [1.0, 1.5], [1.5, 2.0]
        * See if cosmological constraints are improved when we include the highest redshift bin.
 * Forward model scaling relations with the mass-dependent scatter in [Murata et al. (2017)](http://adsabs.harvard.edu/cgi-bin/bib_query?arXiv:1707.01907). We add the redshift dependence to the mean relation. M_pivot is 3x10^14 M_sun/h. The following numbers are derived from redMaPPer, so it's quite low redshift compared to WFIRST, but I do not know better sample than this.
-   * <ln lambda>(M) = A + B ln(M/M_pivot)  + C ln(1+z)
+   * ln lambda(M) = A + B ln(M/M_pivot)  + C ln(1+z)
       * fiducial values: A=3.2, B=1.0, C=0.0
       * prior: flat A=[0.5, 5.0], B=[0.0, 2.0], C=[-0.5, 0.5]
       * A and B are from [Murata et al. (2017)](http://adsabs.harvard.edu/cgi-bin/bib_query?arXiv:1707.01907). C is from [Krause & Eifler (2017)](http://adsabs.harvard.edu/abs/2017MNRAS.470.2100K).
