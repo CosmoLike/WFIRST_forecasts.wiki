@@ -29,7 +29,7 @@
       * fiducial values: sigma_0=0.45, q=-0.15
       * prior: flat signm_0=[0.0, 1.5], q=[-1.5, 1.5]
       * These are from [Murata et al. (2017)](http://adsabs.harvard.edu/cgi-bin/bib_query?arXiv:1707.01907).
-* Scaling relation option 2: HSC cluster catalog paper [Oguri et al. (2017)](http://adsabs.harvard.edu/cgi-bin/bib_query?arXiv:1701.00818) derived an N->M scaling relation (not M->N) with the 0.1 < z < 1.1 cluster sample, although the scaling relation was not derived as a function of redshift and the scatter is not mass dependent. The mean relation can be converted to the M->N relation, and use the mass dependence derived by [Murata et al. (2017)](http://adsabs.harvard.edu/cgi-bin/bib_query?arXiv:1707.01907)?
+* Scaling relation option 2: HSC cluster catalog paper [Oguri et al. (2017)](http://adsabs.harvard.edu/cgi-bin/bib_query?arXiv:1701.00818) derived an N->M scaling relation (not M->N) with the 0.1 < z < 1.1 cluster sample based on N-body simulations, although the scaling relation was not derived as a function of redshift and the scatter is not mass dependent. The mean relation can be converted to the M->N relation, and use the mass dependence derived by [Murata et al. (2017)](http://adsabs.harvard.edu/cgi-bin/bib_query?arXiv:1707.01907)?
 * Include off-centering in lensing signal assuming Gaussian as in [Murata et al. (2017)](http://adsabs.harvard.edu/cgi-bin/bib_query?arXiv:1707.01907).
    * The fraction of off-centered clusters for each redshift bin (f_cen, i) and Off-centering scale relative to aperture radius which is defined as R=1.0*(lamnda/100)**0.2 [Mpc/h] (alpha_off). Note that alpha_off is shared by all the redshift bins.
       * fiducial values: f_cen=0.5, alpha_off=0.08
