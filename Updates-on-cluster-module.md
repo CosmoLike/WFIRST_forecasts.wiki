@@ -31,11 +31,12 @@
       * These are from [Murata et al. (2017)](http://adsabs.harvard.edu/cgi-bin/bib_query?arXiv:1707.01907).
 * Scaling relation option 2: HSC cluster catalog paper [Oguri et al. (2017)](http://adsabs.harvard.edu/cgi-bin/bib_query?arXiv:1701.00818) derived an N->M scaling relation (not M->N) with the 0.1 < z < 1.1 cluster sample, although the scaling relation was not derived as a function of redshift and the scatter is not mass dependent. The mean relation can be converted to the M->N relation, and use the mass dependence derived by [Murata et al. (2017)](http://adsabs.harvard.edu/cgi-bin/bib_query?arXiv:1707.01907)?
 * Include off-centering in lensing signal assuming Gaussian as in [Murata et al. (2017)](http://adsabs.harvard.edu/cgi-bin/bib_query?arXiv:1707.01907).
-   * The fraction of off-centered clusters for each redshift bin (f_cen, i) and Off-centering scale relative to aperture radius which is defined as R=1.0*(lamnda/100)**).2 [Mpc/h] (alpha_off).
-      * fiducial values: f_cen=0.5, alpha=0.08
-      * prior: flat f_cen=[0., 1.0], alpha=[10^-4, 1.0]
+   * The fraction of off-centered clusters for each redshift bin (f_cen, i) and Off-centering scale relative to aperture radius which is defined as R=1.0*(lamnda/100)**0.2 [Mpc/h] (alpha_off). Note that alpha_off is shared by all the redshift bins.
+      * fiducial values: f_cen=0.5, alpha_off=0.08
+      * prior: flat f_cen=[0., 1.0], alpha_off=[10^-4, 1.0]
       * These are from [Murata et al. (2017)](http://adsabs.harvard.edu/cgi-bin/bib_query?arXiv:1707.01907).
-* Incompleteness for each redshift bin: c_i. Should we use the one as a function of redshift and richness?
+* Incompleteness option 1: incompleteness parameter for each redshift bin c_i. Should we use the one as a function of redshift and richness?
    * fiducial values: c_i=0.9
    * prior: Gaussian with sigma=0.05 and with a flat prior c_i<1
    * These are from [Krause & Eifler (2017)](http://adsabs.harvard.edu/abs/2017MNRAS.470.2100K).
+* Incompleteness option 2: Use those derived in the HSC cluster catalog paper ([Oguri et al. (2017)](http://adsabs.harvard.edu/cgi-bin/bib_query?arXiv:1701.00818)), which is the function of mass and redshift (only two redshift bins, though). WFIRST will go deeper, but is it okay to use them, since we can at least introduce the mass and redshift dependence.
