@@ -1,6 +1,16 @@
 Baseline analysis see 
 
-### Survey trades 
+### Survey trades, analysis choices trades 
+* WL: vary survey area and depth (need dn/dz for different survey areas)
+* 3x2pt: vary survey area and depth (need dn/dz for different survey areas)
+* Clusters: vary survey area and depth (analysis choices need to be completed)
+* 3x2pt+clusters: vary survey area and depth (analysis choices need to be completed)
+* include photometric BAO
+* include BAO+RSD 500 deg^2 vs 2000 deg^2
+* All probes
+* All probes + systematics
+* All probes + systematics, different scales
+* For 3x2pt also include MG FOM
 
 ### Existing Chains 
 * like_WFIRST_LSST_4.500000e+01_1.800000e+04_Rmin10_Ncl15_Ntomo10_no_sys_MG
