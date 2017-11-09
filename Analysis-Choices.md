@@ -7,17 +7,21 @@
 
 ## Cosmology
 
-### Fiducial cosmology (following Planck_15_TT_TE_EE_lowP)
-* cosmology.Omega_m   = 0.3156;
-* cosmology.Omega_v   = 0.6844;
-* cosmology.sigma_8   = 0.831;
-* cosmology.n_spec    = 0.9645;  
-* cosmology.w0=-1.;
-* cosmology.wa=0.;
-* cosmology.omb=0.0491685;
-* cosmology.h0=0.6727;
+### Fiducial cosmology (following Planck_15_TT_TE_EE_lowP), Priors are in brackets
+* Omega_m   = 0.3156, flat[0.1 ; 0.6]
+* Omega_v   = 1- Omega_m (assume flat Universe)
+* sigma_8   = 0.831, flat [0.6 ; 0.95]
+* n_spec    = 0.9645, flat [0.85 ; 1.06]  
+* w0        =-1., flat[-2.0 ; 0.0]
+* wa        =0., flat[-2.5 ; 2.5]
+* Omega_b   =0.0491685, flat[0.04 ; 0.055]
+* h0        =0.6727, flat[0.6 ; 0.76]
 
-* cosmology.f_NL = 0.0;
+* mu        =0.0, flat[-4 ; 4]
+* Sigma     =0.0, flat[-4 ; 4]
 
-## Priors
-![systematics priors] http://slac.stanford.edu/~lise/WFIRST_sys.png
+## Systematics: 
+### Fiducial numbers and priors in brackets
+
+* galaxy bias (linear galaxy bias parameter, 1 per tomographic bin)
+
