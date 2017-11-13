@@ -4,6 +4,7 @@
 
 * l_min=30, l_max=5000 (also one run with more conservative scales, e.g. l_max=2000), 15 bins log space
 * Redshift Distribution (see https://github.com/CosmoLike/WFIRST_forecasts/wiki/Survey-Scenarios-and-Redshift-Distributions and http://www.wfirst-hls-cosmology.org/products/ )
+* IMPORTANT: Analysis assumes that source and lens sample are the same, which has the advantage of using 11 photo-z uncertainty parameters instead of 22.
 
 ## Cosmology
 
