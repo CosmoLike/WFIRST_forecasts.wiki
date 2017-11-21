@@ -17,8 +17,8 @@
 ### Parameterization for the WFIRST forecast paper (planned early 2018)
 * Cluster sample
    * mass function convolved with an MOR.
-   * Richness bin: [20, 30], [30, 40], [40, 55], [55, 100] cf) [Murata et al. (2017)](http://adsabs.harvard.edu/cgi-bin/bib_query?arXiv:1707.01907) and [Simet et al. (2017)](http://adsabs.harvard.edu/cgi-bin/bib_query?arXiv:1603.06953)
    * Assume we use clusters identified in CMB-S4, and then use richness measured by WFIRST. In practice, we'll use the richness function with the richness cut that corresponds to M=10^14 Msun/h. This might sound a bit awkward, but it is the best way to use the current machenary of CosmoLike. In the future, we could implement multi-variance MOR.
+   * Richness bin: [Lmin (richness corresponds to M=10^14 Msun/h), 30], [30, 40], [40, 55], [55, 100] cf) [Murata et al. (2017)](http://adsabs.harvard.edu/cgi-bin/bib_query?arXiv:1707.01907) and [Simet et al. (2017)](http://adsabs.harvard.edu/cgi-bin/bib_query?arXiv:1603.06953)
    * Redshift bin: [0.1, 0.4], [0.4, 0.7], [0.7, 1.0], [1.0, 1.5], [1.5, 2.0]
        * It is not clear if constraints are improved by using z>1, given that S/N would be low. See if cosmological constraints are improved when we include high redshift bins. Also the fraction of disturbed clusters might be large at high redshifts, which might cause systematic effects on a cluster finder.
 * Scaling relation option 1: forward model scaling relations with the mass-dependent scatter derived by [Murata et al. (2017)](http://adsabs.harvard.edu/cgi-bin/bib_query?arXiv:1707.01907). We add the redshift dependence to the mean relation. M_pivot is 3x10^14 M_sun/h. The following numbers are derived from redMaPPer, so it's quite low redshift (0.1 < z < 0.33) compared to WFIRST, but I do not know better sample than this.
