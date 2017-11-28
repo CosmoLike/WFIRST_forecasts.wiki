@@ -18,7 +18,7 @@
 * Cluster sample
    * mass function convolved with an MOR.
    * Assume we use SZ clusters identified in CMB-S4, and then use richness measured by WFIRST. In practice, we'll use the richness function with the richness cut that corresponds to M500c = 10^14 Msun (M_200m~10^14 Msun/h; see Fig.37 in [the CMB-S4 Science Book](http://adsabs.harvard.edu/cgi-bin/bib_query?arXiv:1610.02743)). This might sound a bit awkward, but it would avoid systematics in an optical cluster finder due to disturbed clusters at high redshifts, and is the best way to use the current machenary of CosmoLike. In the future, we could implement multi-variance MOR.
-![CMB-S4 projection](wiki/images/CMB-S4_projection.png)
+![CMB-S4 projection](images/CMB-S4_projection.png)
    * Another option is assuming SPT-3G instead of CMB-S4. Hironao looked into SPT-3G numbers in [the SPT-3G overview paper](http://adsabs.harvard.edu/cgi-bin/bib_query?arXiv:1407.2973). Figure. 4 says M500c > 10^14 Msun, which is the same as the CMB-S4 prediction. This is because the noise level of both surveys are almost the same (a few uK arcmin).
    * Richness bin: [Lmin (richness corresponds to M=10^14 Msun/h), 30], [30, 40], [40, 55], [55, 100] cf) [Murata et al. (2017)](http://adsabs.harvard.edu/cgi-bin/bib_query?arXiv:1707.01907) and [Simet et al. (2017)](http://adsabs.harvard.edu/cgi-bin/bib_query?arXiv:1603.06953)
    * Redshift bin: [0.1, 0.4], [0.4, 0.7], [0.7, 1.0], [1.0, 1.5], [1.5, 2.0]
